@@ -1,0 +1,28 @@
+{
+  "slug": "nuvemshop-b2b-cnpj-tax-shield",
+  "name": "Nuvemshop B2B CNPJ-Tax-Shield",
+  "platform": "nuvemshop",
+  "niche": "Nuvemshop App Store • B2B Wholesale Automation",
+  "pitch_summary": "Automatiza a validação de CNPJ via Receita Federal e aplica automaticamente a substituição tributária (ICMS-ST) ou alíquota interestadual baseada no CNAE do comprador, evitando prejuízos fiscais em pedidos de atacado.",
+  "price_display": "R$ 149,90/mês",
+  "actions": [
+    "validate_cnpj_modulo11",
+    "calculate_tax_substitution_delta",
+    "sync_b2b_customer_tier"
+  ],
+  "sample_payload": {
+    "cnpj_number": "12345678000199",
+    "customer_state": "SP",
+    "destination_state": "MG",
+    "order_subtotal": 5400.5,
+    "apply_st_tax": true,
+    "cnae_code": "4649-4/99"
+  },
+  "scopes": [
+    "read_customers",
+    "write_customers",
+    "read_orders",
+    "write_orders"
+  ],
+  "payment_url": "https://buy.stripe.com/00wbJ3fIB1dM8Ogawj9MZ2L"
+}
